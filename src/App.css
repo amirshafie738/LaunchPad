@@ -1,3 +1,12 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background-color: #05010d;
+}
+body{
+  padding: 40px 60px;
+}
 .App {
   text-align: center;
 }
