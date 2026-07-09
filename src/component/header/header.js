@@ -17,7 +17,7 @@ function Header() {
                     </svg>
                     <span>Future Platform</span>
                 </div>
-                <ul>
+                <ul className='.hero-benefit-item'>
                     <li>Home</li>
                     <li>Company</li>
                     <li>Features</li>
