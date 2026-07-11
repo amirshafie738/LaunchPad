@@ -1,0 +1,31 @@
+
+.logo-strip-container {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+    overflow-x: auto;
+  }
+  
+  .logo-card {
+    width: 8%;
+    height: 75px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1px;
+    box-sizing: border-box;
+    flex: 0 0 auto;
+  }
+  
+  .logo-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  
